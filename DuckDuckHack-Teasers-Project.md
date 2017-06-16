@@ -1,0 +1,1 @@
+Included here is a collection of documents comprising my experience at DuckDuckHack, some feedback, and ideas for community outreach and empowerment.  I welcome your thoughts and comments!
